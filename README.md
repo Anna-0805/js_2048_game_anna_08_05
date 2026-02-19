@@ -40,8 +40,8 @@ Clean and responsive layout
 The game ends when no moves are available
 
 ## To run this project locally:
-Clone the repository: git clone https://github.com/anna-0805/js_2048_game_anna_08_05.git
-Navigate to the project folder: cd js_2048_game_anna_08_05
-Install dependencies (if any): npm install
-Start the development server: npm start
-Open in browser: http://localhost:3000
+1. Clone the repository: git clone https://github.com/anna-0805/js_2048_game_anna_08_05.git
+2. Navigate to the project folder: cd js_2048_game_anna_08_05
+3. Install dependencies (if any): npm install
+4. Start the development server: npm start
+5. Open in browser: http://localhost:3000
