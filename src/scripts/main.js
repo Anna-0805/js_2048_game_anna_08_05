@@ -1,6 +1,6 @@
 'use strict';
 
-import { Game } from '../modules/Game.class';
+import Game  from '../modules/Game.class';
 import { BOARD_SIZE } from '../modules/constants';
 
 const game = new Game();
