@@ -48,7 +48,7 @@ git clone https://github.com/anna-0805/js_2048_game_anna_08_05.git
 ```bash
 cd js_2048_game_anna_08_05
 ```
-3. Install dependencies (if any):
+3. Install dependencies:
 ```bash
 npm install
 ```
